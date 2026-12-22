@@ -10,7 +10,7 @@ This is the llms.txt file for Shirone. It provides a machine-readable directory 
 - [Archive](https://fanchanghong650-hub.github.io/archive/): Chronological index of all published writings.
 
 ## Articles
-- [被 Mac 触控板逼疯之后，我用 Python 写出了 KiCad 任意进制计数器](https://fanchanghong650-hub.github.io/posts/python-eda-mod-n-counter/): 从一节数电 60 进制计数器实验出发，一路踩坑 Falstad 与 KiCad 10，最终用几十行 Python 实现零飞线、自动归约的 2~99 任意进制原理图生成与 ngspice 仿真，并整理了一份 Python × KiCad 社区进阶项目清单。
+- [故乡啊](https://fanchanghong650-hub.github.io/posts/guxiang/): 原来我的故乡里，既有一个远在几千公里之外，可以乘火车回去的广东，也有一个只能通过回忆抵达的盛夏。
 
 ## Full Text Dump
 - [Full Text Archive](https://fanchanghong650-hub.github.io/llms-full.txt): Complete, concatenated Markdown content of all public articles for full-context ingestion.
