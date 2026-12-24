@@ -1,8 +1,8 @@
-# Shirone
+# 趁树梢还留有一丝白昼
 
-> A Material 3 anime blog
+> 江鸟
 
-This is the llms.txt file for Shirone. It provides a machine-readable directory of published articles and core pages for Large Language Models.
+This is the llms.txt file for 趁树梢还留有一丝白昼. It provides a machine-readable directory of published articles and core pages for Large Language Models.
 
 ## Core Pages
 - [Home](https://fanchanghong650-hub.github.io/): Main blog entrance and latest post stream.

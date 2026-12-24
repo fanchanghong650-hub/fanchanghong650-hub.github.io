@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh_CN">
-  <title>Shirone</title>
-  <subtitle>A Material 3 anime blog</subtitle>
+  <title>趁树梢还留有一丝白昼</title>
+  <subtitle>江鸟</subtitle>
   <link href="https://fanchanghong650-hub.github.io/" rel="alternate" type="text/html"/>
   <link href="https://fanchanghong650-hub.github.io/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://fanchanghong650-hub.github.io/</id>
@@ -64,7 +64,7 @@
 <p>好在，马上就要放假了。</p>
 <p>等回到广东，先去吃一碟肠粉吧。</p>
 ]]></content>
-    <author><name>Shirone</name></author>
+    <author><name>江鸟</name></author>
     <category term="随笔"/>
   </entry>
 </feed>
