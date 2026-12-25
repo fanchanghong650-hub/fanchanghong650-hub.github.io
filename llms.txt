@@ -11,6 +11,7 @@ This is the llms.txt file for 趁树梢还留有一丝白昼. It provides a mach
 - [关于](https://fanchanghong650-hub.github.io/about/): 关于江鸟与这个站点。
 
 ## Articles
+- [平安夜](https://fanchanghong650-hub.github.io/posts/2026-12-24-9axe8/): 昏黄的街灯好像也比平时闪耀，温柔了一些。
 - [故乡啊](https://fanchanghong650-hub.github.io/posts/guxiang/): 原来我的故乡里，既有一个远在几千公里之外，可以乘火车回去的广东，也有一个只能通过回忆抵达的盛夏。
 
 ## Full Text Dump
