@@ -11,3 +11,52 @@ body[data-current-page="home"] .banner-stage__image {object-position:50% 38%}
 #banner-wrapper .banner-stage__copy--home h1{font:500 clamp(23px,3.65vw,66px)/1.35 "Songti SC","STSong",serif;letter-spacing:.06em;text-wrap:balance}
 #banner-wrapper .banner-stage__copy--home p{font:400 clamp(14px,1.18vw,20px)/1.6 "Songti SC","STSong",serif;letter-spacing:.075em;margin-top:1em}
 @media(max-width:600px){#banner-wrapper .banner-stage__copy--home h1{font-size:6.5vw;letter-spacing:.03em}}
+
+/* 手记和关于页共享一张阅读纸，切换页面时跟随当前正文。 */
+:root { --journal-serif: "Songti SC", "STSong", "Noto Serif CJK SC", serif; }
+body:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) {
+  --journal-width: 51rem;
+}
+body:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) :is(#sidebar, #sidebar-secondary, #category-bar-region, .banner-stage__copy--context, .banner-wave) { display:none; }
+body:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) #main-grid {
+  display:block; max-width:var(--journal-width); margin-inline:auto;
+}
+body:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) #main-content-column {
+  width:100%; min-width:0;
+}
+@media(min-width:1024px) {
+  html[data-wallpaper-mode="banner"] body[data-banner-has-desktop=true]:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) {
+    --banner-stage-height: 9rem;
+    --banner-content-top: 7rem;
+  }
+  body:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) #banner-wrapper {
+    height:9rem; overflow:hidden;
+  }
+  body:has(#swup-container:is([data-current-page="post"],[data-current-page="about"])) #banner-wrapper .banner-stage__scrim {
+    background:linear-gradient(to bottom,rgba(18,14,27,.62),rgba(18,14,27,.27));
+  }
+}
+#swup-container .post-card {
+  padding:clamp(1.4rem, 4.8vw, 3.6rem) clamp(1.15rem, 5vw, 4rem) 2rem;
+}
+#swup-container .post-card [data-pagefind-meta="title"] {
+  font-family:var(--journal-serif); font-weight:600; letter-spacing:.05em;
+}
+#swup-container:is([data-current-page="post"],[data-current-page="about"]) .markdown-content {
+  font: 400 clamp(1.0625rem,1.35vw,1.18rem)/2 var(--journal-serif);
+  letter-spacing:.02em; overflow-wrap:anywhere; color:var(--on-surface);
+}
+#swup-container .markdown-content p { line-height:inherit; margin-block:1.3em; }
+#swup-container .markdown-content p img { display:block; margin:2rem auto; max-width:100%; height:auto; border-radius:var(--shape-corner-m); }
+#swup-container .markdown-content p code { letter-spacing:normal; }
+body[data-current-page="home"] #main-grid { max-width:73rem; margin-inline:auto; }
+body[data-current-page="home"] #category-bar-region { display:none; }
+body[data-current-page="home"] #main-grid .m3-blog-postcard__body { padding:clamp(1.4rem,3vw,2.6rem); }
+#main-grid .m3-blog-postcard__title { font:600 clamp(1.55rem,2vw,2rem)/1.45 var(--journal-serif); letter-spacing:.045em; }
+#main-grid .m3-blog-postcard__desc { font:400 1.0625rem/1.95 var(--journal-serif); margin-block:1.25rem; color:var(--on-surface); }
+#main-grid .m3-blog-postcard__enter { background:transparent; }
+#main-grid .m3-blog-postcard__arrow { display:none; }
+@media(max-width:600px) {
+  #swup-container .markdown-content p { margin-block:1.1em; }
+  #swup-container .markdown-content p img { margin-block:1.4rem; }
+}

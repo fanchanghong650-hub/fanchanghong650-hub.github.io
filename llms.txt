@@ -5,9 +5,10 @@
 This is the llms.txt file for 趁树梢还留有一丝白昼. It provides a machine-readable directory of published articles and core pages for Large Language Models.
 
 ## Core Pages
-- [Home](https://fanchanghong650-hub.github.io/): Main blog entrance and latest post stream.
-- [About](https://fanchanghong650-hub.github.io/about/): Author profile, technical stack, and background.
-- [Archive](https://fanchanghong650-hub.github.io/archive/): Chronological index of all published writings.
+- [主页](https://fanchanghong650-hub.github.io/): 趁树梢还留有一丝白昼首页与最新手记。
+- [手记](https://fanchanghong650-hub.github.io/archive/): 按时间整理的全部公开手记索引。
+- [片刻](https://fanchanghong650-hub.github.io/pianke/): 留住画面与片刻感受的相册记录。
+- [关于](https://fanchanghong650-hub.github.io/about/): 关于江鸟与这个站点。
 
 ## Articles
 - [故乡啊](https://fanchanghong650-hub.github.io/posts/guxiang/): 原来我的故乡里，既有一个远在几千公里之外，可以乘火车回去的广东，也有一个只能通过回忆抵达的盛夏。
