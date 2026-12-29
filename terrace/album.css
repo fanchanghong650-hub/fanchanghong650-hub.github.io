@@ -87,8 +87,8 @@ river-album[data-cinema]:before{content:"";position:absolute;inset:7% 7% 16%;z-i
 [data-cinema] .tr-book{max-width:65rem}
 [data-cinema] .tr-tools{border-color:transparent;margin:0 0 .5em}
 .tr-frame{position:relative;display:flex;justify-content:center;align-items:center}
-.tr-shot{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:clamp(270px,54svh,49vw);max-height:47vw;background:#080910c2;box-shadow:0 18px 55px #0003;cursor:zoom-in}
-.tr-shot>img{height:100%;width:100%;object-fit:contain;display:block}
+.tr-shot{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:clamp(270px,54svh,49vw);max-height:47vw;background:transparent;cursor:zoom-in}
+.tr-shot>img{height:100%;width:100%;object-fit:contain;display:block;filter:drop-shadow(0 12px 22px #0003)}
 .tr-shot>span{bottom:14px;right:14px;opacity:0;color:white;transition:opacity var(--turn)}
 .tr-shot:hover>span,.tr-shot:focus-visible>span{opacity:1}
 [data-step],[data-slide],[data-close]{position:absolute;display:grid;place-items:center;z-index:2;min-width:46px;min-height:46px;border-radius:50%;background:#0d0f2160;font-size:22px;transition:background var(--turn)}
