@@ -47,7 +47,7 @@ body:has(#swup-container:is([data-current-page="post"],[data-current-page="about
   letter-spacing:.02em; overflow-wrap:anywhere; color:var(--on-surface);
 }
 #swup-container .markdown-content p { line-height:inherit; margin-block:1.3em; }
-#swup-container .markdown-content p img { display:block; margin:2rem auto; max-width:100%; height:auto; border-radius:var(--shape-corner-m); }
+#swup-container .markdown-content p img:not([src^="/stickers/xiaoyu/"]) { display:block; margin:2rem auto; max-width:100%; height:auto; border-radius:var(--shape-corner-m); }
 #swup-container .markdown-content p code { letter-spacing:normal; }
 body[data-current-page="home"] #main-grid { max-width:73rem; margin-inline:auto; }
 body[data-current-page="home"] #category-bar-region { display:none; }
@@ -58,5 +58,25 @@ body[data-current-page="home"] #main-grid .m3-blog-postcard__body { padding:clam
 #main-grid .m3-blog-postcard__arrow { display:none; }
 @media(max-width:600px) {
   #swup-container .markdown-content p { margin-block:1.1em; }
-  #swup-container .markdown-content p img { margin-block:1.4rem; }
+  #swup-container .markdown-content p img:not([src^="/stickers/xiaoyu/"]) { margin-block:1.4rem; }
+}
+
+/* 夜行贴纸使用普通 Markdown 图片。独占一段时渲染器会移除外层的 p。 */
+#swup-container .markdown-content img[src^="/stickers/xiaoyu/"] {
+  display: inline-block;
+  vertical-align: -0.48em;
+  width: 1.9em;
+  height: 1.9em;
+  object-fit: contain;
+  margin: 0 0.12em;
+  cursor: default;
+  box-shadow: none;
+  border-radius: 0;
+}
+#swup-container .markdown-content > img[src^="/stickers/xiaoyu/"],
+#swup-container .markdown-content blockquote > img[src^="/stickers/xiaoyu/"] {
+  display: block;
+  width: clamp(88px, 6em, 120px);
+  height: auto;
+  margin: 1.2em auto;
 }
